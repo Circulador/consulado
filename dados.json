@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T20:05:37.502Z",
+    "generated_at": "2026-11-30T06:57:10.113Z",
     "source": "OneDrive (B + JSI + P, filas segregadas)",
     "sheets_raw": [
       "B: 201",
-      "JSI: 186",
+      "JSI: 187",
       "P: 27"
     ],
-    "raw_total": 414,
+    "raw_total": 415,
     "duplicates_removed": 2,
     "homonym_warnings": 14,
     "homonyms": [
@@ -155,10 +155,10 @@
     ],
     "by_sheet": {
       "B": 201,
-      "JSI": 185,
+      "JSI": 186,
       "P": 26
     },
-    "total": 412
+    "total": 413
   },
   "records": [
     {
@@ -3250,6 +3250,14 @@
       "origem": "JSI"
     },
     {
+      "entrega": "2026-11-25",
+      "nome": "MHCA",
+      "grupo": "2",
+      "resol": null,
+      "planilha": "JSI",
+      "origem": "JSI"
+    },
+    {
       "entrega": "2024-10-24",
       "nome": "JSP - RPR",
       "grupo": "CMP",
@@ -3453,7 +3461,7 @@
       "entrega": "2026-11-18",
       "nome": "MHCA",
       "grupo": "2",
-      "resol": null,
+      "resol": "2026-11-25",
       "planilha": "P",
       "origem": "P"
     }
