@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T01:24:17.019Z",
+    "generated_at": "2026-12-02T01:35:34.759Z",
     "source": "OneDrive (B + JSI + P, filas segregadas)",
     "sheets_raw": [
       "B: 201",
-      "JSI: 187",
+      "JSI: 188",
       "P: 27"
     ],
-    "raw_total": 415,
+    "raw_total": 416,
     "duplicates_removed": 2,
     "homonym_warnings": 14,
     "homonyms": [
@@ -155,10 +155,10 @@
     ],
     "by_sheet": {
       "B": 201,
-      "JSI": 186,
+      "JSI": 187,
       "P": 26
     },
-    "total": 413
+    "total": 414
   },
   "records": [
     {
@@ -1653,7 +1653,7 @@
       "entrega": "2025-11-21",
       "nome": "JFB-RMC",
       "grupo": "1",
-      "resol": null,
+      "resol": "2026-11-22",
       "planilha": "B",
       "origem": "B"
     },
@@ -3237,6 +3237,14 @@
       "entrega": "2026-11-19",
       "nome": "FRSAC",
       "grupo": "ADM",
+      "resol": null,
+      "planilha": "JSI",
+      "origem": "JSI"
+    },
+    {
+      "entrega": "2026-11-22",
+      "nome": "JFB-RMC",
+      "grupo": "1",
       "resol": null,
       "planilha": "JSI",
       "origem": "JSI"
