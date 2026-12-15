@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T07:27:53.201Z",
+    "generated_at": "2026-12-15T09:42:43.178Z",
     "source": "OneDrive (B + JSI + P, filas segregadas)",
     "sheets_raw": [
-      "B: 201",
-      "JSI: 189",
+      "B: 202",
+      "JSI: 190",
       "P: 27"
     ],
-    "raw_total": 417,
+    "raw_total": 419,
     "duplicates_removed": 2,
     "homonym_warnings": 14,
     "homonyms": [
@@ -154,11 +154,11 @@
       }
     ],
     "by_sheet": {
-      "B": 201,
-      "JSI": 188,
+      "B": 202,
+      "JSI": 189,
       "P": 26
     },
-    "total": 415
+    "total": 417
   },
   "records": [
     {
@@ -1702,6 +1702,14 @@
       "nome": "DMA",
       "grupo": "1",
       "resol": null,
+      "planilha": "B",
+      "origem": "B"
+    },
+    {
+      "entrega": "2025-12-03",
+      "nome": "IGFF",
+      "grupo": "1",
+      "resol": "2026-12-14",
       "planilha": "B",
       "origem": "B"
     },
@@ -3268,6 +3276,14 @@
     {
       "entrega": "2026-12-09",
       "nome": "BSB",
+      "grupo": "1",
+      "resol": null,
+      "planilha": "JSI",
+      "origem": "JSI"
+    },
+    {
+      "entrega": "2026-12-14",
+      "nome": "IGFF",
       "grupo": "1",
       "resol": null,
       "planilha": "JSI",
