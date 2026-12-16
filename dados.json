@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T09:42:43.178Z",
+    "generated_at": "2026-12-16T05:41:12.540Z",
     "source": "OneDrive (B + JSI + P, filas segregadas)",
     "sheets_raw": [
       "B: 202",
-      "JSI: 190",
+      "JSI: 191",
       "P: 27"
     ],
-    "raw_total": 419,
-    "duplicates_removed": 2,
+    "raw_total": 420,
+    "duplicates_removed": 3,
     "homonym_warnings": 14,
     "homonyms": [
       {
@@ -1765,7 +1765,7 @@
       "entrega": "2026-11-03",
       "nome": "MHCA",
       "grupo": "2",
-      "resol": null,
+      "resol": "2026-11-25",
       "planilha": "B",
       "origem": "B"
     },
